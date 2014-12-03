@@ -8,3 +8,8 @@ Basic tasks description have been found http://www.rabbitmq.com/tutorials/tutori
 Task 1 "Hello World".
 
 ![Task 1 "Hello World" description.](https://github.com/constructor-igor/TechSugar/blob/master/MessageQueue/Task1/task1Description.png)
+
+***
+
+Task 2 "Work Queues".
+![Task 12 "Work Queues" description.](https://github.com/constructor-igor/TechSugar/blob/master/MessageQueue/Task2/task2Description.png)
