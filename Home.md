@@ -1,4 +1,4 @@
-Solution **MessageQueueSamples** contains basic applications for MSMQ (and probably other) queue libraries introduction.
+Solution **MessageQueueSamples** contains basic applications for MSMQ (and probably other) queue library introduction.
 
 Basic tasks description have been found http://www.rabbitmq.com/tutorials/tutorial-one-dotnet.html
 
