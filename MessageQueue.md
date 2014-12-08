@@ -18,5 +18,6 @@ Task 2 "Work Queues".
 ***
 
 Task 3 "Publish/Subscribe".
+
 ![Task 3 "Publish/Subscribe" description.](https://github.com/constructor-igor/TechSugar/blob/master/MessageQueue/Task3/task3Description.png)
 
