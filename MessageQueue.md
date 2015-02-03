@@ -24,3 +24,5 @@ Task 3 "Publish/Subscribe".
 To config MSMQ for multi-casting do next:
 
 ![Select "Multicasting support" in "Turns Windows features on or off"](https://github.com/constructor-igor/TechSugar/blob/master/MessageQueue/Task3/Screens/MSMQ-Windows-Feature-Settings.png)
+
+![Create new private queue](https://github.com/constructor-igor/TechSugar/blob/master/MessageQueue/Task3/Screens/NewPrivateQueue.png)
