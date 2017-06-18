@@ -1,5 +1,6 @@
 **WinDbg**
 - [WinDbg Superpowers for .NET Developers — Sasha Goldshtein](https://www.youtube.com/watch?v=8t1aTbnZ2CE)
+- [Good tutorial for WinDbg?](https://stackoverflow.com/questions/4946685/good-tutorial-for-windbg)
 
 **Tips**
 * load extension for .NET
