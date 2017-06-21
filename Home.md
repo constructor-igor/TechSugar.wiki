@@ -6,6 +6,9 @@
 * [Algorithms](https://github.com/constructor-igor/TechSugar/wiki/Algorithms)
 * [Events](https://github.com/constructor-igor/TechSugar/wiki/Events)
 
+**Course**
+* [Course "Big Data Analysis with Scala and Spark"](https://github.com/constructor-igor/TechSugar/issues/338)
+
 **Json**
 * [From Zero To Hero In JSON With C#](http://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
 * [Newtonsoft](http://www.newtonsoft.com/json)
