@@ -12,3 +12,6 @@
 **Json**
 * [From Zero To Hero In JSON With C#](http://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
 * [Newtonsoft](http://www.newtonsoft.com/json)
+
+**Python**
+* [Introducing Dash](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)
