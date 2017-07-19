@@ -11,3 +11,4 @@
 * [An introduction to Support Vector Machines (SVM)](https://monkeylearn.com/blog/introduction-to-support-vector-machines-svm)
 * [Using the TensorFlow API: An Introductory Tutorial Series](http://www.kdnuggets.com/2017/06/using-tensorflow-api-tutorial-series.html)
 * [Hello, TensorFlow. Библиотека машинного обучения от Google](https://habrahabr.ru/post/305578/)
+* [Visualizable Tensorflow](https://medium.com/@tartavull/visualizable-tensorflow-260e27e25567)
