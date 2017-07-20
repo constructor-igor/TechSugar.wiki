@@ -12,3 +12,4 @@
 * [Using the TensorFlow API: An Introductory Tutorial Series](http://www.kdnuggets.com/2017/06/using-tensorflow-api-tutorial-series.html)
 * [Hello, TensorFlow. Библиотека машинного обучения от Google](https://habrahabr.ru/post/305578/)
 * [Visualizable Tensorflow](https://medium.com/@tartavull/visualizable-tensorflow-260e27e25567)
+* [CatBoost is an open-source gradient boosting on decision trees library with categorical features support out of the box for Python, R](https://github.com/catboost/catboost)
