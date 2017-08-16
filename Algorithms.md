@@ -14,3 +14,4 @@
 * [Visualizable Tensorflow](https://medium.com/@tartavull/visualizable-tensorflow-260e27e25567)
 * [CatBoost is an open-source gradient boosting on decision trees library with categorical features support out of the box for Python, R](https://github.com/catboost/catboost)
 * [Разработка → Нейронные сети: практическое применение](https://m.habrahabr.ru/post/322392/)
+* [Разработка → Нейросеть в 11 строчек на Python](https://m.habrahabr.ru/post/271563/)
