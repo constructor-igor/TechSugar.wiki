@@ -13,7 +13,7 @@
 * [Hello, TensorFlow. Библиотека машинного обучения от Google](https://habrahabr.ru/post/305578/)
 * [Visualizable Tensorflow](https://medium.com/@tartavull/visualizable-tensorflow-260e27e25567)
 * [CatBoost is an open-source gradient boosting on decision trees library with categorical features support out of the box for Python, R](https://github.com/catboost/catboost)
-* [Разработка → Нейронные сети: практическое применение](https://m.habrahabr.ru/post/322392/)
+* **done** [Разработка → Нейронные сети: практическое применение](https://m.habrahabr.ru/post/322392/)
 * **done** [Разработка → Нейросеть в 11 строчек на Python](https://m.habrahabr.ru/post/271563/)
 * [Lecture 25 - Задача классификации изображений на практике](https://www.coursera.org/learn/data-analysis-applications/lecture/GJYSN/zadacha-klassifikatsii-izobrazhienii-na-praktikie)
 * [The Hitchhiker’s Guide to Machine Learning in Python](https://medium.freecodecamp.org/the-hitchhikers-guide-to-machine-learning-algorithms-in-python-bfad66adb378)
