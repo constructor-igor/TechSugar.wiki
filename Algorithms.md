@@ -4,6 +4,8 @@
 * PID Controller
   * https://gist.github.com/chaosmail/8372717
   * http://code.activestate.com/recipes/577231-discrete-pid-controller/
+* Contour
+  * [Алгоритмы выделения контуров изображений](https://habrahabr.ru/post/114452/)
 * Prior knowledge
 * Segmentation approach
 * Region growing
@@ -17,4 +19,3 @@
 * **done** [Разработка → Нейросеть в 11 строчек на Python](https://m.habrahabr.ru/post/271563/)
 * [Lecture 25 - Задача классификации изображений на практике](https://www.coursera.org/learn/data-analysis-applications/lecture/GJYSN/zadacha-klassifikatsii-izobrazhienii-na-praktikie)
 * [The Hitchhiker’s Guide to Machine Learning in Python](https://medium.freecodecamp.org/the-hitchhikers-guide-to-machine-learning-algorithms-in-python-bfad66adb378)
-* [Алгоритмы выделения контуров изображений](https://habrahabr.ru/post/114452/)
