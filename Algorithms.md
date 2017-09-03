@@ -4,6 +4,7 @@
 * PID Controller
   * https://gist.github.com/chaosmail/8372717
   * http://code.activestate.com/recipes/577231-discrete-pid-controller/
+  * [py-control, a Python playground to experiment with PID controllers](https://github.com/cheind/py-control)
 * Contour
   * [Алгоритмы выделения контуров изображений](https://habrahabr.ru/post/114452/)
 * Prior knowledge
