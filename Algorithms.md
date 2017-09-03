@@ -4,6 +4,7 @@
 * PID Controller
   * https://gist.github.com/chaosmail/8372717
   * http://code.activestate.com/recipes/577231-discrete-pid-controller/
+  * [DISCRETE PID CONTROLLER (PYTHON RECIPE)](http://code.activestate.com/recipes/577231-discrete-pid-controller/)
   * [py-control, a Python playground to experiment with PID controllers](https://github.com/cheind/py-control)
   * [A PID Controller For Lego Mindstorms Robots](http://www.inpharmix.com/jps/PID_Controller_For_Lego_Mindstorms_Robots.html)
 * Contour
