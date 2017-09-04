@@ -8,6 +8,7 @@
   * [py-control, a Python playground to experiment with PID controllers](https://github.com/cheind/py-control)
   * [A PID Controller For Lego Mindstorms Robots](http://www.inpharmix.com/jps/PID_Controller_For_Lego_Mindstorms_Robots.html)
   * [PID Controller Simplified](https://radhesh.wordpress.com/2008/05/11/pid-controller-simplified/)
+  * [Introduction to PID control](http://www.machinedesign.com/sensors/introduction-pid-control)
 * Contour
   * [Алгоритмы выделения контуров изображений](https://habrahabr.ru/post/114452/)
 * Prior knowledge
