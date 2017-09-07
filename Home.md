@@ -5,6 +5,8 @@
 * [WinDbg](https://github.com/constructor-igor/TechSugar/wiki/WinDbg)
 * [Algorithms](https://github.com/constructor-igor/TechSugar/wiki/Algorithms)
 * [Events](https://github.com/constructor-igor/TechSugar/wiki/Events)
+* PACS
+  * [PACS-сервер своими руками](https://habrahabr.ru/post/193134/)
 
 **Course**
 * [Course "Big Data Analysis with Scala and Spark"](https://github.com/constructor-igor/TechSugar/issues/338)
