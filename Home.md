@@ -13,6 +13,7 @@
 * [100 бесплатных онлайн-курсов на русском языке](https://github.com/constructor-igor/TechSugar/issues/100)
 * [HTML5 Introduction](https://github.com/constructor-igor/TechSugar/issues/108)
 * [Introduction to ASP.NET MVC](https://github.com/constructor-igor/TechSugar/issues/196)
+* [Открытый курс машинного обучения](https://github.com/constructor-igor/TechSugar/issues/309)
 
 **Json**
 * [From Zero To Hero In JSON With C#](http://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
