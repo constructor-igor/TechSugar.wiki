@@ -26,3 +26,7 @@
 
 **Bots**
 * [Why chatbots fail](https://github.com/constructor-igor/TechSugar/issues/301)
+
+**GPU**
+* [GPU Introduction](https://github.com/constructor-igor/TechSugar/issues/48)
+* [Utilizing the GPU with c#](https://github.com/constructor-igor/TechSugar/issues/47)
