@@ -17,3 +17,6 @@
 
 **Python**
 * [Introducing Dash](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)
+
+** Linux
+* [Linux basics](https://github.com/constructor-igor/TechSugar/issues/308)
