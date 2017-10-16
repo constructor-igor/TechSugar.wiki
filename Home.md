@@ -11,6 +11,7 @@
 **Course**
 * [Course "Big Data Analysis with Scala and Spark"](https://github.com/constructor-igor/TechSugar/issues/338)
 * [100 бесплатных онлайн-курсов на русском языке](https://github.com/constructor-igor/TechSugar/issues/100)
+* [HTML5 Introduction](https://github.com/constructor-igor/TechSugar/issues/108)
 
 **Json**
 * [From Zero To Hero In JSON With C#](http://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
