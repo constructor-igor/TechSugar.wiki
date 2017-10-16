@@ -20,3 +20,6 @@
 
 **Linux**
 * [Linux basics](https://github.com/constructor-igor/TechSugar/issues/308)
+
+**Bots**
+* [Why chatbots fail](https://github.com/constructor-igor/TechSugar/issues/301)
