@@ -18,6 +18,9 @@
 **Python**
 * [Introducing Dash](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)
 
+**Scala**
+* [Scala Intro](https://github.com/constructor-igor/TechSugar/issues/274)
+
 **Linux**
 * [Linux basics](https://github.com/constructor-igor/TechSugar/issues/308)
 
