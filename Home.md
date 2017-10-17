@@ -9,6 +9,7 @@
   * [PACS-сервер своими руками](https://habrahabr.ru/post/193134/)
 * NuGet
   * [Maarten Balliauw — NuGet beyond Hello World](https://github.com/constructor-igor/TechSugar/issues/352)
+  * Dave Glick [nuget posts](https://daveaglick.com/tags/nuget)
 
 **Course**
 * [Course "Big Data Analysis with Scala and Spark"](https://github.com/constructor-igor/TechSugar/issues/338)
