@@ -7,6 +7,8 @@
 * [Events](https://github.com/constructor-igor/TechSugar/wiki/Events)
 * PACS
   * [PACS-сервер своими руками](https://habrahabr.ru/post/193134/)
+* NuGet
+  * [Maarten Balliauw — NuGet beyond Hello World](https://github.com/constructor-igor/TechSugar/issues/352)
 
 **Course**
 * [Course "Big Data Analysis with Scala and Spark"](https://github.com/constructor-igor/TechSugar/issues/338)
