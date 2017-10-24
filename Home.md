@@ -11,6 +11,9 @@
   * [Maarten Balliauw — NuGet beyond Hello World](https://github.com/constructor-igor/TechSugar/issues/352)
   * Dave Glick [nuget posts](https://daveaglick.com/tags/nuget)
 
+**Books**
+* [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
+
 **Course**
 * [Course "Big Data Analysis with Scala and Spark"](https://github.com/constructor-igor/TechSugar/issues/338)
 * [100 бесплатных онлайн-курсов на русском языке](https://github.com/constructor-igor/TechSugar/issues/100)
