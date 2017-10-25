@@ -28,3 +28,4 @@
 * [The Hitchhiker’s Guide to Machine Learning in Python](https://medium.freecodecamp.org/the-hitchhikers-guide-to-machine-learning-algorithms-in-python-bfad66adb378)
 * [Применение нейросетей в распознавании изображений](https://geektimes.ru/post/74326/)
 * [Разработка → Краткий курс машинного обучения или как создать нейронную сеть для решения скоринг задачи](https://m.habrahabr.ru/post/340792/.com)
+* [Алгоритмы построения пути для беспилотного автомобиля. Лекция Яндекса](https://habrahabr.ru/company/yandex/blog/340674/)
