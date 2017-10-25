@@ -13,6 +13,7 @@
 
 **Books**
 * [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
+* [Деловая переписка на английском языке: фразы и советы](https://habrahabr.ru/company/netologyru/blog/340358/)
 
 **Course**
 * [Course "Big Data Analysis with Scala and Spark"](https://github.com/constructor-igor/TechSugar/issues/338)
