@@ -10,6 +10,7 @@
 * NuGet
   * [Maarten Balliauw — NuGet beyond Hello World](https://github.com/constructor-igor/TechSugar/issues/352)
   * Dave Glick [nuget posts](https://daveaglick.com/tags/nuget)
+* [Nancy](https://github.com/constructor-igor/TechSugar/wiki/Nancy)
 
 **Books**
 * [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
