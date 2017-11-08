@@ -12,6 +12,7 @@
   * Dave Glick [nuget posts](https://daveaglick.com/tags/nuget)
 * [Nancy](https://github.com/constructor-igor/TechSugar/wiki/Nancy)
 * [Stack on a budget (free SW services)](https://github.com/constructor-igor/TechSugar/issues/261)
+* [Unmanaged C++ library в .NET. Полная интеграция](https://github.com/constructor-igor/TechSugar/issues/58)
 
 **Books**
 * [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
