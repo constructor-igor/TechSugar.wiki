@@ -5,4 +5,4 @@
 * [x] [Создаем первое приложение на NancyFX. Часть пятая. Super Simple View Engine](https://habrahabr.ru/post/201490/)
 * [x] [Создаем первое приложение на NancyFX часть пятая. Тестирование приложения](https://habrahabr.ru/post/203346/)
 * [x] [Создаем первое приложение на NancyFX. Часть шестая. Nancy.Selfhosting](https://habrahabr.ru/post/203350/)
-* [ ] [ITmeze](https://github.com/constructor-igor/TechSugar/issues/221)
+* [ ] [ITmeze.com](https://github.com/constructor-igor/TechSugar/issues/221)
