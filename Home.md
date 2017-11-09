@@ -50,6 +50,7 @@
 
 **Bots**
 * [Why chatbots fail](https://github.com/constructor-igor/TechSugar/issues/301)
+* [Stepic.org в Telegram: как мы разрабатывали бота и что из этого получилось](https://github.com/constructor-igor/TechSugar/issues/168)
 
 **GPU**
 * [GPU Introduction](https://github.com/constructor-igor/TechSugar/issues/48)
