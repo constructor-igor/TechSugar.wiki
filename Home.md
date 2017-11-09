@@ -13,6 +13,8 @@
 * [Nancy](https://github.com/constructor-igor/TechSugar/wiki/Nancy)
 * [Stack on a budget (free SW services)](https://github.com/constructor-igor/TechSugar/issues/261)
 * [Unmanaged C++ library в .NET. Полная интеграция](https://github.com/constructor-igor/TechSugar/issues/58)
+* Optimization
+  * [Putting Your Data and Code in Order: Optimization and Memory](https://github.com/constructor-igor/TechSugar/issues/107)
 
 **Books**
 * [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
