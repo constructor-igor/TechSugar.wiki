@@ -27,6 +27,7 @@
 * [Introduction to ASP.NET MVC](https://github.com/constructor-igor/TechSugar/issues/196)
 * [Открытый курс машинного обучения](https://github.com/constructor-igor/TechSugar/issues/309)
 * [Amazon ML](https://github.com/constructor-igor/TechSugar/issues/161)
+* [бесплатный курс "JS: подготовка к работе"] (https://github.com/constructor-igor/TechSugar/issues/141)
 
 **Json**
 * [From Zero To Hero In JSON With C#](http://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
