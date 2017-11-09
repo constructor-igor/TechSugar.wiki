@@ -37,6 +37,7 @@
 
 **Java**
 * [Java Spring introduction ](https://github.com/constructor-igor/TechSugar/issues/300)
+* [Sprint boot "Hello, world" sample.](https://github.com/constructor-igor/TechSugar/issues/306)
 
 **Scala**
 * [Scala Intro](https://github.com/constructor-igor/TechSugar/issues/274)
