@@ -30,6 +30,9 @@
 * [Amazon ML](https://github.com/constructor-igor/TechSugar/issues/161)
 * [бесплатный курс "JS: подготовка к работе"](https://github.com/constructor-igor/TechSugar/issues/141)
 
+**.NET**
+* [Руководство по ASP.NET MVC 5](https://metanit.com/sharp/mvc5/)
+
 **Json**
 * [From Zero To Hero In JSON With C#](http://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
 * [Newtonsoft](http://www.newtonsoft.com/json)
