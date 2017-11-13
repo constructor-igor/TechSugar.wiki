@@ -41,6 +41,7 @@
 **Python**
 * [Introducing Dash](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)
 * [Python Web UI Intro](https://github.com/constructor-igor/TechSugar/issues/313)
+* [Финансовый Telegram-бот за 30 минут с Market Data API](https://github.com/constructor-igor/TechSugar/issues/259)
 
 **Java**
 * [Java Spring introduction ](https://github.com/constructor-igor/TechSugar/issues/300)
