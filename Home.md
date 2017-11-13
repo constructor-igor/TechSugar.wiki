@@ -29,6 +29,7 @@
 * [Открытый курс машинного обучения](https://github.com/constructor-igor/TechSugar/issues/309)
 * [Amazon ML](https://github.com/constructor-igor/TechSugar/issues/161)
 * [бесплатный курс "JS: подготовка к работе"](https://github.com/constructor-igor/TechSugar/issues/141)
+* [Курс "Введение в машинное обучение" ](https://github.com/constructor-igor/TechSugar/issues/152)
 
 **.NET**
 * [Руководство по ASP.NET MVC 5](https://metanit.com/sharp/mvc5/)
