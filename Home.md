@@ -53,6 +53,7 @@
 
 **Powershell**
 * [Learn with Free PowerShell Editor and Tools PowerShell Plus - Free Tool](https://www.idera.com/productssolutions/freetools/powershellplus/overview)
+* [Powershell in VS Debugger](https://github.com/constructor-igor/TechSugar/issues/92)
 
 **Linux**
 * [Linux basics](https://github.com/constructor-igor/TechSugar/issues/308)
