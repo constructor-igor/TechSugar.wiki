@@ -51,6 +51,9 @@
 **Scala**
 * [Scala Intro](https://github.com/constructor-igor/TechSugar/issues/274)
 
+**Powershell**
+* [Learn with Free PowerShell Editor and Tools PowerShell Plus - Free Tool](https://www.idera.com/productssolutions/freetools/powershellplus/overview)
+
 **Linux**
 * [Linux basics](https://github.com/constructor-igor/TechSugar/issues/308)
 
