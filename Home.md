@@ -71,5 +71,8 @@
 * [Intro to Parallel Programming (GPU)](https://github.com/constructor-igor/TechSugar/issues/59)
 * [CUDA 5.0 and Visual Studio 2012 Configuration](https://github.com/constructor-igor/TechSugar/issues/61)
 
+**Azure**
+* [Azure Worker](https://github.com/constructor-igor/TechSugar/issues/267)
+
 **Excel**
 * ["What is the algorithm to convert an Excel Column Letter into its Number?" (javascript)](https://github.com/constructor-igor/TechSugar/issues/348)
