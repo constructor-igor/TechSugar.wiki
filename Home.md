@@ -75,6 +75,7 @@
 * [Azure Worker](https://github.com/constructor-igor/TechSugar/issues/267)
 * [Azure Batch](https://github.com/constructor-igor/TechSugar/issues/272)
 * [Azure Training](https://github.com/constructor-igor/TechSugar/issues/263)
+* [Azure Active Directory (AD) Integration](https://github.com/constructor-igor/TechSugar/issues/264)
 
 **Excel**
 * ["What is the algorithm to convert an Excel Column Letter into its Number?" (javascript)](https://github.com/constructor-igor/TechSugar/issues/348)
