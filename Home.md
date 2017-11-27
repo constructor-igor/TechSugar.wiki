@@ -65,6 +65,10 @@
 **API**
 * [GitHub gist API](https://github.com/constructor-igor/TechSugar/issues/2)
 
+**Log**
+* [elastic](https://github.com/constructor-igor/TechSugar/issues/325)
+* [Seq](https://getseq.net/)
+
 **GPU**
 * [GPU Introduction](https://github.com/constructor-igor/TechSugar/issues/48)
 * [Utilizing the GPU with c#](https://github.com/constructor-igor/TechSugar/issues/47)
