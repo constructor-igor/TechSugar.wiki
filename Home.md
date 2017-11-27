@@ -64,6 +64,7 @@
 
 **API**
 * [GitHub gist API](https://github.com/constructor-igor/TechSugar/issues/2)
+* [API best practices](https://github.com/constructor-igor/TechSugar/issues/220)
 
 **Log**
 * [elastic](https://github.com/constructor-igor/TechSugar/issues/325)
