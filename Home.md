@@ -69,6 +69,7 @@
 **Log**
 * [elastic](https://github.com/constructor-igor/TechSugar/issues/325)
 * [Seq](https://getseq.net/)
+* [Собираем пользовательскую активность в WPF](https://habrahabr.ru/company/devexpress/blog/343358/)
 
 **GPU**
 * [GPU Introduction](https://github.com/constructor-igor/TechSugar/issues/48)
