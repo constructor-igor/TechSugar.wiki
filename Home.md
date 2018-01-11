@@ -87,3 +87,6 @@
 
 **Excel**
 * ["What is the algorithm to convert an Excel Column Letter into its Number?" (javascript)](https://github.com/constructor-igor/TechSugar/issues/348)
+
+**Git**
+* [Flight rules for Git](https://github.com/k88hudson/git-flight-rules)
