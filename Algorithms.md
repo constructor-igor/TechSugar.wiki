@@ -30,3 +30,4 @@
 * [Разработка → Краткий курс машинного обучения или как создать нейронную сеть для решения скоринг задачи](https://m.habrahabr.ru/post/340792/.com)
 * [Алгоритмы построения пути для беспилотного автомобиля. Лекция Яндекса](https://habrahabr.ru/company/yandex/blog/340674/)
 * [Разработка → Как работает метод главных компонент (PCA) на простом примере](https://habrahabr.ru/post/304214/)
+* [Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)
