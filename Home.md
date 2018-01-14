@@ -45,6 +45,7 @@
 * [Финансовый Telegram-бот за 30 минут с Market Data API](https://github.com/constructor-igor/TechSugar/issues/259)
 * [Python, под пиратским флагом](https://habrahabr.ru/post/346146/)
 * [Пишем бота-кликера на Python для Lineage 2](https://habrahabr.ru/post/346258/)
+* [28 Jupyter Notebook tips, tricks, and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/)
 
 **Java**
 * [Java Spring introduction ](https://github.com/constructor-igor/TechSugar/issues/300)
