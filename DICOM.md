@@ -1,0 +1,2 @@
+* [Storage Commitment](http://dicomiseasy.blogspot.co.il/2012/06/storage-commitment.html)
+* [Introduction to DICOM - Chapter 5 – Solving a DICOM Communication Problem](http://dicomiseasy.blogspot.co.il/2011/12/introduction-to-dicom-chapter-5-solving.html)
