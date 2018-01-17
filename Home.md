@@ -7,6 +7,7 @@
 * [Events](https://github.com/constructor-igor/TechSugar/wiki/Events)
 * PACS
   * [PACS-сервер своими руками](https://habrahabr.ru/post/193134/)
+* [DICOM](https://github.com/constructor-igor/TechSugar/wiki/DICOM)
 * NuGet
   * [Maarten Balliauw — NuGet beyond Hello World](https://github.com/constructor-igor/TechSugar/issues/352)
   * Dave Glick [nuget posts](https://daveaglick.com/tags/nuget)
