@@ -49,6 +49,7 @@
 * [28 Jupyter Notebook tips, tricks, and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/)
 * [Advanced Numpy Techniques](https://nbviewer.jupyter.org/github/vlad17/np-learn/blob/master/presentation.ipynb)
 * [Регулярные выражения в Python от простого к сложному. Подробности, примеры, картинки, упражнения](https://habrahabr.ru/post/349860/)
+* [schedule](https://schedule.readthedocs.io/en/stable/)
 
 **Java**
 * [Java Spring introduction ](https://github.com/constructor-igor/TechSugar/issues/300)
