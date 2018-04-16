@@ -3,6 +3,7 @@
 - [Good tutorial for WinDbg?](https://stackoverflow.com/questions/4946685/good-tutorial-for-windbg)
 - [Поиск неисправностей с помощью WinDbg, Sos и Sosex](https://github.com/constructor-igor/TechSugar/issues/322)
 - [WinDbg Superpowers for .NET Developers — Sasha Goldshtein](https://github.com/constructor-igor/TechSugar/issues/316)
+- [.NET Debugging Demos Lab 3: Memory](https://blogs.msdn.microsoft.com/tess/2008/02/15/net-debugging-demos-lab-3-memory/)
 
 **Tips**
 * load extension for .NET
@@ -12,4 +13,6 @@
 ```
 * dump managed stack for all threads :  ```~*e!clrstack```
 
-*  !dumpheap -stat
+```
+!dumpheap -stat
+```
