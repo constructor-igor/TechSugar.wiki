@@ -11,3 +11,5 @@
 .load C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\sos.dll
 ```
 * dump managed stack for all threads :  ```~*e!clrstack```
+
+*  !dumpheap -stat
