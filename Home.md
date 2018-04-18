@@ -52,6 +52,9 @@
 * [schedule](https://schedule.readthedocs.io/en/stable/)
 * [Intro to pdvega - Plotting for Pandas using Vega-Lite](http://pbpython.com/pdvega.html)
 
+**Javascript**
+* [D3 in Depth](http://d3indepth.com)
+
 **Java**
 * [Java Spring introduction ](https://github.com/constructor-igor/TechSugar/issues/300)
 * [Sprint boot "Hello, world" sample.](https://github.com/constructor-igor/TechSugar/issues/306)
