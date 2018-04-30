@@ -51,6 +51,7 @@
 * [Регулярные выражения в Python от простого к сложному. Подробности, примеры, картинки, упражнения](https://habrahabr.ru/post/349860/)
 * [schedule](https://schedule.readthedocs.io/en/stable/)
 * [Intro to pdvega - Plotting for Pandas using Vega-Lite](http://pbpython.com/pdvega.html)
+* [Pandas on Ray: Make Pandas faster by replacing one line of your code](https://rise.cs.berkeley.edu/blog/pandas-on-ray/)
 
 **Javascript**
 * [D3 in Depth](http://d3indepth.com)
