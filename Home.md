@@ -54,6 +54,7 @@
 * [Intro to pdvega - Plotting for Pandas using Vega-Lite](http://pbpython.com/pdvega.html)
 * [Pandas on Ray: Make Pandas faster by replacing one line of your code](https://rise.cs.berkeley.edu/blog/pandas-on-ray/)
 * [Pipenv: A Guide to the New Python Packaging Tool](https://realpython.com/pipenv-guide/)
+* [Itertools in Python 3, By Example](https://realpython.com/python-itertools/)
 
 **Javascript**
 * [D3 in Depth](http://d3indepth.com)
