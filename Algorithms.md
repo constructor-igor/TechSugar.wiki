@@ -31,3 +31,4 @@
 * [Алгоритмы построения пути для беспилотного автомобиля. Лекция Яндекса](https://habrahabr.ru/company/yandex/blog/340674/)
 * [Разработка → Как работает метод главных компонент (PCA) на простом примере](https://habrahabr.ru/post/304214/)
 * [Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)
+* [Object Detection with 10 lines of code](https://towardsdatascience.com/object-detection-with-10-lines-of-code-d6cb4d86f606)
