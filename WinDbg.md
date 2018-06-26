@@ -16,3 +16,9 @@
 ```
 !dumpheap -stat
 ```
+
+from https://blogs.msdn.microsoft.com/junfeng/2007/07/05/break-on-exception-in-windows-debugger/
+```
+To break on the unknown exception, we can use "sxe e0434352".
+To remove the break point, use "sxd e0434352"
+```
