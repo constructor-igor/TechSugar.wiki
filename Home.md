@@ -37,6 +37,9 @@
 * [Руководство по ASP.NET MVC 5](https://metanit.com/sharp/mvc5/)
 * [Руководство по ASP.NET Core 2.0](https://metanit.com/sharp/aspnet5/)
 
+**Design Patterns**
+* [Простое объяснение принципов SOLID](https://habr.com/company/mailru/blog/412699/)
+
 **Json**
 * [From Zero To Hero In JSON With C#](http://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
 * [Newtonsoft](http://www.newtonsoft.com/json)
