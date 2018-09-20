@@ -37,6 +37,7 @@
 * [Руководство по ASP.NET MVC 5](https://metanit.com/sharp/mvc5/)
 * [Руководство по ASP.NET Core 2.0](https://metanit.com/sharp/aspnet5/)
 * [Отладка как процесс](https://habr.com/company/jugru/blog/420793/)
+* [Dynamic container proof of concept](https://nesteruk.wordpress.com/2018/07/25/dynamic-container-proof-of-concept/)
 
 **Design Patterns**
 * [Простое объяснение принципов SOLID](https://habr.com/company/mailru/blog/412699/)
