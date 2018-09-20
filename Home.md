@@ -45,19 +45,7 @@
 * [Newtonsoft](http://www.newtonsoft.com/json)
 
 **Python**
-* [Introducing Dash](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)
-* [Python Web UI Intro](https://github.com/constructor-igor/TechSugar/issues/313)
-* [Финансовый Telegram-бот за 30 минут с Market Data API](https://github.com/constructor-igor/TechSugar/issues/259)
-* [Python, под пиратским флагом](https://habrahabr.ru/post/346146/)
-* [Пишем бота-кликера на Python для Lineage 2](https://habrahabr.ru/post/346258/)
-* [28 Jupyter Notebook tips, tricks, and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/)
-* [Advanced Numpy Techniques](https://nbviewer.jupyter.org/github/vlad17/np-learn/blob/master/presentation.ipynb)
-* [Регулярные выражения в Python от простого к сложному. Подробности, примеры, картинки, упражнения](https://habrahabr.ru/post/349860/)
-* [schedule](https://schedule.readthedocs.io/en/stable/)
-* [Intro to pdvega - Plotting for Pandas using Vega-Lite](http://pbpython.com/pdvega.html)
-* [Pandas on Ray: Make Pandas faster by replacing one line of your code](https://rise.cs.berkeley.edu/blog/pandas-on-ray/)
-* [Pipenv: A Guide to the New Python Packaging Tool](https://realpython.com/pipenv-guide/)
-* [Itertools in Python 3, By Example](https://realpython.com/python-itertools/)
+[[Python]]
 
 **Javascript**
 * [D3 in Depth](http://d3indepth.com)
