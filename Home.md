@@ -69,6 +69,7 @@
 **Bots**
 * [Why chatbots fail](https://github.com/constructor-igor/TechSugar/issues/301)
 * [Stepic.org в Telegram: как мы разрабатывали бота и что из этого получилось](https://github.com/constructor-igor/TechSugar/issues/168)
+* [Create basic Messaging Telegram Bot with c# .net](https://www.youtube.com/watch?v=YcEyvUf22AQ)
 
 **API**
 * [GitHub gist API](https://github.com/constructor-igor/TechSugar/issues/2)
