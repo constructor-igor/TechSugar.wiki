@@ -42,6 +42,7 @@
 
 **Design Patterns**
 * [Простое объяснение принципов SOLID](https://habr.com/company/mailru/blog/412699/)
+* [Шаблоны проектирования с человеческим лицом](https://m.habr.com/company/mailru/blog/325492/)
 
 **Json**
 * [From Zero To Hero In JSON With C#](http://www.c-sharpcorner.com/article/from-zero-to-hero-in-json-with-c-shar/)
