@@ -13,3 +13,4 @@
 * [Pipenv: A Guide to the New Python Packaging Tool](https://realpython.com/pipenv-guide/)
 * [Itertools in Python 3, By Example](https://realpython.com/python-itertools/)
 * [Fast, Flexible, Easy and Intuitive: How to Speed Up Your Pandas Projects](https://realpython.com/fast-flexible-pandas/)
+* [Python: как уменьшить расход памяти вдвое, добавив всего одну строчку кода?](https://habr.com/post/427909/)
