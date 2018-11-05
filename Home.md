@@ -39,6 +39,7 @@
 * [Руководство по ASP.NET Core 2.0](https://metanit.com/sharp/aspnet5/)
 * [Отладка как процесс](https://habr.com/company/jugru/blog/420793/)
 * [Dynamic container proof of concept](https://nesteruk.wordpress.com/2018/07/25/dynamic-container-proof-of-concept/)
+* [Стэн Драпкин. Ловушки высокоуровневой криптографии в .NE](https://habr.com/company/jugru/blog/428121/)
 
 **Design Patterns**
 * [Простое объяснение принципов SOLID](https://habr.com/company/mailru/blog/412699/)
