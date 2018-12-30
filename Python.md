@@ -16,3 +16,6 @@
 * [Python: как уменьшить расход памяти вдвое, добавив всего одну строчку кода?](https://habr.com/post/427909/)
 * [Continuous Integration with Python: An Introduction](https://realpython.com/python-continuous-integration/)
 * [15 Python Libraries for Data Science](https://www.upwork.com/hiring/data/15-python-libraries-data-science/)
+* [cProfile for high-level profiling ]
+* [line_profiler](https://github.com/rkern/line_profiler)
+* [Some visualization can be suppliedby Snakeviz](https://jiffyclub.github.io/snakeviz)
