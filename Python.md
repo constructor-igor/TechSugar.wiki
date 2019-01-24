@@ -20,3 +20,4 @@
 * [line_profiler](https://github.com/rkern/line_profiler)
 * [Some visualization can be suppliedby Snakeviz](https://jiffyclub.github.io/snakeviz)
 * [Async IO in Python: A Complete Walkthrough](https://realpython.com/async-io-python/)
+* [Speed Up Your Python Program With Concurrency](https://realpython.com/python-concurrency/)
