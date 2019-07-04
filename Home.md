@@ -18,6 +18,7 @@
   * [Putting Your Data and Code in Order: Optimization and Memory](https://github.com/constructor-igor/TechSugar/issues/107)
 * [За пять дней я прошел собеседования в пяти компаниях Силиконовой долины и получил пять предложений о работе](https://github.com/constructor-igor/TechSugar/issues/373)
 * [Docotic.Pdf Library](https://bitmiracle.com/pdf-library/)
+* Elastic Seach - Open Distro (https://opendistro.github.io/for-elasticsearch/)
 
 **Books**
 * [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
