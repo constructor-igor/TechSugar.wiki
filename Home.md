@@ -18,7 +18,8 @@
   * [Putting Your Data and Code in Order: Optimization and Memory](https://github.com/constructor-igor/TechSugar/issues/107)
 * [За пять дней я прошел собеседования в пяти компаниях Силиконовой долины и получил пять предложений о работе](https://github.com/constructor-igor/TechSugar/issues/373)
 * [Docotic.Pdf Library](https://bitmiracle.com/pdf-library/)
-* Elastic Seach - Open Distro (https://opendistro.github.io/for-elasticsearch/)
+* [Elastic Seach - Open Distro](https://opendistro.github.io/for-elasticsearch/)
+* [How to Make a Twitter Bot in Python With Tweepy](https://realpython.com/twitter-bot-python-tweepy/)
 
 **Books**
 * [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
