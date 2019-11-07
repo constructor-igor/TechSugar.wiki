@@ -21,6 +21,8 @@
 * [Elastic Seach - Open Distro](https://opendistro.github.io/for-elasticsearch/)
 * [How to Make a Twitter Bot in Python With Tweepy](https://realpython.com/twitter-bot-python-tweepy/)
 * [[TFS]]
+* [Ignite](https://ignite.apache.org/)
+  * [Ignite.NET](https://www.youtube.com/watch?v=V2847lMqObw&feature=em-subs_digest)
 
 **Books**
 * [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
