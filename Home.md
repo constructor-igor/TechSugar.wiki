@@ -105,3 +105,6 @@
 
 **Git**
 * [Flight rules for Git](https://github.com/k88hudson/git-flight-rules)
+
+**Youtube**
+* [Парсинг YouTube, включая подгружаемые данные, без YouTube API](https://habr.com/ru/post/505888/)
