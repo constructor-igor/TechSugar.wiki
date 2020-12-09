@@ -95,6 +95,7 @@
 * [CUDA 5.0 and Visual Studio 2012 Configuration](https://github.com/constructor-igor/TechSugar/issues/61)
 
 **Azure**
+* [Azure]([[Azure_Overview]])
 * [Azure Worker](https://github.com/constructor-igor/TechSugar/issues/267)
 * [Azure Batch](https://github.com/constructor-igor/TechSugar/issues/272)
 * [Azure Training](https://github.com/constructor-igor/TechSugar/issues/263)
