@@ -1,3 +1,4 @@
+* [Ультимативный гайд по поиску утечек памяти в Python](https://habr.com/ru/company/domclick/blog/532030/)
 * [[NamedTuple]]
 * [Introducing Dash](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)
 * [Python Web UI Intro](https://github.com/constructor-igor/TechSugar/issues/313)
