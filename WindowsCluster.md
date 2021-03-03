@@ -10,4 +10,5 @@ References:
  :heavy_exclamation_mark:
 - [!] [Implementing Failover Clustering with Windows Server 2016 Hyper-V](http://www.msserverpro.com/implementing-failover-clustering-windows-server-2016-hyper-v/)
 
+emoji: https://www.webfx.com/tools/emoji-cheat-sheet/
 
