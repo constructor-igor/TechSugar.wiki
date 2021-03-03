@@ -8,7 +8,8 @@ References:
 - [Что нового в Windows Server 2016 Failover Clustering](https://habr.com/ru/company/microsoft/blog/316928/)
 
  :heavy_exclamation_mark:
-- [!] [Implementing Failover Clustering with Windows Server 2016 Hyper-V](http://www.msserverpro.com/implementing-failover-clustering-windows-server-2016-hyper-v/)
+- [Configuring iSCSI Storage and Initiator in Windows Server 2016](http://www.msserverpro.com/configuring-iscsi-storage-initiator-windows-server-2016/)
+- [Implementing Failover Clustering with Windows Server 2016 Hyper-V](http://www.msserverpro.com/implementing-failover-clustering-windows-server-2016-hyper-v/)
 
 emoji: https://www.webfx.com/tools/emoji-cheat-sheet/
 
