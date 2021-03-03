@@ -4,6 +4,6 @@ References:
 - http://winrollup.com/enable-hyper-v-role-in-windows-10-creators-edition-professional-enterprise-and-education-vs-android-emulators
 - Hyper-V PowerShell: https://docs.microsoft.com/en-us/powershell/module/hyper-v/?view=win10-ps
 - http://www.msserverpro.com/using-azure-portal-create-virtual-networks-add-subnets-setting-dns-server-address/
-- Подготовка инфраструктуры и развертывание отказоустойчивого кластера на Windows Server 2012: https://habr.com/ru/post/212595/
+- [Подготовка инфраструктуры и развертывание отказоустойчивого кластера на Windows Server 2012](https://habr.com/ru/post/212595/)
 
 
