@@ -6,6 +6,8 @@ References:
 - http://www.msserverpro.com/using-azure-portal-create-virtual-networks-add-subnets-setting-dns-server-address/
 - [Подготовка инфраструктуры и развертывание отказоустойчивого кластера на Windows Server 2012](https://habr.com/ru/post/212595/)
 - [Что нового в Windows Server 2016 Failover Clustering](https://habr.com/ru/company/microsoft/blog/316928/)
-- [Implementing Failover Clustering with Windows Server 2016 Hyper-V](http://www.msserverpro.com/implementing-failover-clustering-windows-server-2016-hyper-v/)
+
+ :heavy_exclamation_mark:
+- [!] [Implementing Failover Clustering with Windows Server 2016 Hyper-V](http://www.msserverpro.com/implementing-failover-clustering-windows-server-2016-hyper-v/)
 
 
