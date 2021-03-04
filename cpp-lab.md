@@ -31,6 +31,9 @@ int main()
     CString directoryPath = GetDirectory();
     std::wcout << "directoryPath: " << directoryPath.GetString() << std::endl;
 
+    CString jsonFile = directoryPath + "\\..\\configuration.json";
+    std::wcout << "jsonFile: " << jsonFile.GetString() << std::endl;
+
     //WCHAR exeFilePath[MAX_PATH];
     //GetModuleFileNameW(NULL, exeFilePath, MAX_PATH);
     ////CString exePath = CString(exeFilePath);
