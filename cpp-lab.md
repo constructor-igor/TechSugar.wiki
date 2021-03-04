@@ -45,3 +45,7 @@ int main()
     //std::string directory = std::filesystem::path(exeFilePath).parent_path().u8string();
 }
 ```
+Hello World!
+directoryPath: D:\My\MyProjects\@TechSugar\TechSugar\cpp-lab\CppLab\Debug
+```
+
