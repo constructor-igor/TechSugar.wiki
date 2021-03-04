@@ -1,6 +1,7 @@
 
 **Topics**
 * [Windows Clister](https://github.com/constructor-igor/TechSugar/wiki/WindowsCluster)
+* [c++ lab](https://github.com/constructor-igor/TechSugar/wiki/cpp-lab)
 * [MessageQueue](https://github.com/constructor-igor/TechSugar/wiki/MessageQueue)
 * [12 инструментов для отладки .NET-приложений по производительности и по памяти](https://habrahabr.ru/company/jugru/blog/328294/)
 * [WinDbg](https://github.com/constructor-igor/TechSugar/wiki/WinDbg)
