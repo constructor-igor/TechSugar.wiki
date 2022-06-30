@@ -25,6 +25,9 @@
 * [[TFS]]
 * [Ignite](https://ignite.apache.org/)
   * [Ignite.NET](https://www.youtube.com/watch?v=V2847lMqObw&feature=em-subs_digest)
+* Математика для 3D-приложений.
+  * https://habr.com/ru/company/unigine/blog/671294/
+  * https://habr.com/ru/company/unigine/blog/672930/
 
 **Books**
 * [Hexlet recommendations](https://ru.hexlet.io/pages/recommended-books)
